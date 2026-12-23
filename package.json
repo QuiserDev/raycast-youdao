@@ -1,0 +1,21 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "youdao-quick-translate",
+  "version": "1.0.0",
+  "private": true,
+  "title": "Youdao Quick Translate",
+  "description": "有道中英互译与查词",
+  "icon": "icon.png",
+  "author": "quiser",
+  "license": "MIT",
+  "platforms": ["macOS"],
+  "categories": ["Productivity"],
+  "commands": [{"name":"translate","title":"Youdao Translate","description":"有道翻译 · 输入中英文实时查词","mode":"view","keywords":["yd","有道","翻译"]}],
+  "preferences": [
+    {"name":"appKey","title":"AppKey","description":"有道智云应用 ID（翻译必填）","type":"textfield","required":false},
+    {"name":"appSecret","title":"AppSecret","description":"有道智云应用密钥（翻译必填）","type":"password","required":false}
+  ],
+  "scripts": {"dev":"ray develop","build":"ray build -e dist -o dist --exit-on-error","test":"node --test tests/*.mjs"},
+  "dependencies": {"@raycast/api":"2.18.1"},
+  "devDependencies": {"@types/node":"26.6.5","@types/react":"19.3.0","typescript":"~5.9.3"}
+}
